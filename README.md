@@ -45,5 +45,5 @@ at the same time, also a ready-to-use device for researchers not skilled on elec
 &emsp; &emsp; &emsp; ![Shield](https://github.com/Open-Stim/openstim/blob/main/Additional%20files/Shield.png)
 ### • More about the lab, at our website: [LINNce](https://ufsj.edu.br/vrcota/linnce.php)
 
-### LICENSE
+### [LICENSE](https://github.com/Open-Stim/openstim/blob/main/LICENSE)
 ##### Documentation licensed under the Creative Commons Attribution Share Alike 4.0 International License
