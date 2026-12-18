@@ -25,7 +25,7 @@ delivering mono or biphasic pulses with constant current (even in face of varyin
 board. Stimulation parameters (pulse frequency, pulse duration, number and polarity of phases) can be controlled by a touch screen and/or by knobs.
 In this entry, we published the version which is controlled mostly by a touch screen display, but this can be easily substituted by manual controls 
 (switches and additional knobs) with or without a LCD display to further reduce costs (variation not yet published). These variations and openness of 
-the design (which is provisionally certified by OSHWA with UID BR000007) makes Open Stim a very flexible stimulation platform for experienced users and, 
+the design Certified by OSHWA on 2 July 2021 (UID BR000007) makes Open Stim a very flexible stimulation platform for experienced users and, 
 at the same time, also a ready-to-use device for researchers not skilled on electronics. 
 
 ### DISCLAIMER
@@ -35,7 +35,7 @@ at the same time, also a ready-to-use device for researchers not skilled on elec
 ### STIMULATOR PARAMETERS
 -Current: 15 µA up to 1200 µA <br/>
 -Frequency: 0.1 Hz up to 300 Hz <br/>
--Duty Cycle: 4 µs up to 1 s <br/>
+-Pulse width (per phase): 4 µs up to half the period <br/>
 -Biphasic Pulses <br/>
 -Low battery indicator <br/>
 
