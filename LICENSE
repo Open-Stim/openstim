@@ -1,16 +1,19 @@
 1. Documentation – Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0)
 
-<P align="justify">The project documentation is distributed under the Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0) license. This license permits the reproduction, distribution, translation, adaptation, and commercial use of the documentation, provided that appropriate credit is given to the original authors, a reference to the license is included, and any modifications are indicated. Furthermore, derivative works must be distributed under the same license or a compatible license, ensuring that the documentation and its adaptations remain openly accessible. 
+The project documentation is distributed under the Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0) license. This license permits the reproduction, <br/>
+distribution, translation, adaptation, and commercial use of the documentation, provided that appropriate credit is given to the original authors, a reference to the license is <br/>
+included, and any modifications are indicated. Furthermore, derivative works must be distributed under the same license or a compatible license, ensuring that the documentation and its adaptations remain openly accessible. <br/>
+
 Creative Commons+1
 
 
 2. Hardware – CERN Open Hardware Licence Version 2.0 – Permissive (CERN-OHL-P-2.0)
 
-<P align="justify">The project hardware is licensed under the CERN Open Hardware Licence Version 2.0 – Permissive (CERN-OHL-P-2.0), an open-source hardware license developed to facilitate the sharing, reuse, and development of electronic and mechanical designs. It allows users to study, manufacture, reproduce, modify, and commercially distribute hardware designs and products derived from the original project. As a permissive license, it does not require modified designs to be released under the same licensing terms or their source files to be publicly disclosed. However, copyright and licensing notices must be preserved, and modifications must be properly identified when modified designs are redistributed. The license also provides an explicit grant of applicable patent rights under its terms. 
+The project hardware is licensed under the CERN Open Hardware Licence Version 2.0 – Permissive (CERN-OHL-P-2.0), an open-source hardware license developed to facilitate the sharing, reuse, and development of electronic and mechanical designs. It allows users to study, manufacture, reproduce, modify, and commercially distribute hardware designs and products derived from the original project. As a permissive license, it does not require modified designs to be released under the same licensing terms or their source files to be publicly disclosed. However, copyright and licensing notices must be preserved, and modifications must be properly identified when modified designs are redistributed. The license also provides an explicit grant of applicable patent rights under its terms. 
 Open Source Initiative+1
 
 
 3. Software – MIT License (MIT)
 
-<P align="justify">The project software is distributed under the MIT License, a permissive open-source software license that grants users broad rights to use, copy, modify, merge, publish, distribute, sublicense, and commercially exploit the software. It also allows integration into other software applications, including proprietary and closed-source solutions, without requiring the disclosure of modified source code or the adoption of the same license for derivative works. The main requirement is to retain the original copyright notice and license text in all copies or substantial portions of the software. Additionally, the software is provided without warranty, and its authors are not held liable for damages arising from its use.
+The project software is distributed under the MIT License, a permissive open-source software license that grants users broad rights to use, copy, modify, merge, publish, distribute, sublicense, and commercially exploit the software. It also allows integration into other software applications, including proprietary and closed-source solutions, without requiring the disclosure of modified source code or the adoption of the same license for derivative works. The main requirement is to retain the original copyright notice and license text in all copies or substantial portions of the software. Additionally, the software is provided without warranty, and its authors are not held liable for damages arising from its use.
       
